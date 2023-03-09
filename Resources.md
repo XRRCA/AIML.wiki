@@ -2,15 +2,18 @@
 * [Mediapipe selfie segmentation example](https://github.com/google/mediapipe/blob/master/docs/solutions/selfie_segmentation.md)
 
 ## No code / Low code
-* DALL-E
-* Midjourney
-* Stable Diffusion
+* [OpenAI DALL-E](https://labs.openai.com/)
+* [Midjourney](https://www.midjourney.com/app/)
+* [Stable Diffusion](https://stablediffusionweb.com/#demo)
 
 
 # Text
-* GPT3
-* ChatGPT
+* [OpenAI GPT3](https://platform.openai.com/playground/p/default-ad-product-description?model=text-davinci-003)
+## No code / Low code
+* [Open AI ChatGPT](https://chat.openai.com/)
 * Google Bard
+* Bing AI
+
 
 # Audio
 * [RAVE](https://github.com/acids-ircam/RAVE)
