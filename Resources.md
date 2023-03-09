@@ -5,6 +5,7 @@
 * [OpenAI DALL-E](https://labs.openai.com/)
 * [Midjourney](https://www.midjourney.com/app/)
 * [Stable Diffusion](https://stablediffusionweb.com/#demo)
+* [Jasper Art](https://www.jasper.ai/art)
 
 
 # Text
