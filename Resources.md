@@ -20,4 +20,5 @@
 * [RAVE](https://github.com/acids-ircam/RAVE)
 
 # Multi-purpose
+* [Replicate](https://replicate.com/)
 * Google Cloud: [AutoML](https://cloud.google.com/automl) & [VertexAI](https://cloud.google.com/vertex-ai)
