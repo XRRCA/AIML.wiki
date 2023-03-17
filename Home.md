@@ -25,3 +25,6 @@ A _neural network_ is type of machine learning model that involves a network of 
 # Key takeaways
 
 Although many artifical intelligence algorithms and machine learning methods are designed to produce results for human tasks with human-like competency, it's important to remember that artificial intelligence is not fundamentally human. It would be amiss to consider AI to think in similar ways to human beings - when was the last time you preprocessed 400 million images and labels to create a generalized understanding of image to text relationships? - and similarly incorrect to consider it alive, at least in the same way that human beings are.
+
+# Disclaimer
+This article was written with the help of `gpt-3.5-turbo`.
