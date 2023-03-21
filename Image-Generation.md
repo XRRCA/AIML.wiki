@@ -4,9 +4,9 @@ Image generation is the creation of new ML-generated images by using a model tra
 
 # No Code Generators
 
-## [OpenAI DALL-E](https://labs.openai.com/)
+## [OpenAI DALL•E](https://labs.openai.com/)
 
-DALL-E is OpenAI's deep learning model for generating images given text descriptions, and was trained on a dataset of 400 million public images and caption pairs. Of the options on this list, DALL-E might generate the most straightforward results.
+DALL•E is OpenAI's deep learning model for generating images given text descriptions, and was trained on a dataset of 400 million public images and caption pairs. Of the options on this list, DALL•E might generate the most straightforward results.
 
 ## [Midjourney](https://www.midjourney.com/app/)
 
