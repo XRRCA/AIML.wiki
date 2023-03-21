@@ -12,7 +12,7 @@
 * [OpenAI GPT3](https://platform.openai.com/playground/p/default-ad-product-description?model=text-davinci-003)
 ## No code / Low code
 * [Open AI ChatGPT](https://chat.openai.com/)
-* Google Bard
+* [Google Bard](https://bard.google.com/)
 * Bing AI
 
 
