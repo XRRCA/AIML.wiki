@@ -1,4 +1,4 @@
-# Image generation
+# Image Generation
 
 Image generation is the creation of new ML-generated images by using a model trained on massive datasets of representative images. 
 
