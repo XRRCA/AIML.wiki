@@ -19,3 +19,5 @@ Midjourney is an image generator built by a company headed by David Holz, who co
 
 # A note on bias
 It's important to note that existing biases in the training dataset are reflected in the output in the model; i.e. if the training dataset has more men than women, or white individuals than individuals of color, as it often does, it will output more images of those people in situations where gender or race hasn't been specified.
+
+OpenAI mentions some of these issues in their [DALL•E 2 system card](https://github.com/openai/dalle-2-preview/blob/main/system-card.md).
