@@ -1,4 +1,5 @@
 # Images
+* 3D model generation from 2D image with [NVIDIA NeRF](https://developer.nvidia.com/blog/getting-started-with-nvidia-instant-nerfs/)
 * [Mediapipe selfie segmentation example](https://github.com/google/mediapipe/blob/master/docs/solutions/selfie_segmentation.md)
 
 ## No code / Low code
