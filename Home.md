@@ -1,4 +1,14 @@
 # Introduction
+<img width="494" alt="Screenshot of Midjourney's Discord interface showing an example generation with four options for the prompt 'Royal College of Art'" src="https://user-images.githubusercontent.com/3166481/232823821-cdf1a2b1-0cae-41d5-a0c2-9b26b6b4db3d.png">
+
+`Midjourney, a diffusion model based image generation service`
+
+
+![Screenshot of ChatGPT interface showing an example conversation with the human user saying 'royal college of art' and ChatGPT responding with a description](https://user-images.githubusercontent.com/3166481/232823934-d04d297f-6de7-4f63-aad6-c4982e1f672d.png)
+
+`ChatGPT, a chat service built on top of GPT, a large language model transformer trained
+on a 2021 scrape of the internet to generate English language text`
+
 
 Artificial Intelligence (AI) is a type of computer technology that is capable of performing tasks that usually require human intelligence, and broadly refers to such algorithms which can perform tasks such as making decisions, generating images, identifying objects, and solving basic problems. It can be used to analyze data and make predictions, interpret images and detect patterns, and even create visual art. By leveraging advanced algorithms and computer processing power, AI enables artists to explore more creative possibilities. AI can also help artists generate ideas and create works of art that are unique and unexpected, augmenting and expanding the creative process.
 
