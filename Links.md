@@ -8,7 +8,6 @@
 * [Stable Diffusion](https://stablediffusionweb.com/#demo)
 * [Jasper Art](https://www.jasper.ai/art)
 
-
 # Text
 * [OpenAI GPT3](https://platform.openai.com/playground/p/default-ad-product-description?model=text-davinci-003)
 ## No code / Low code
@@ -16,10 +15,10 @@
 * [Google Bard](https://bard.google.com/)
 * Bing AI
 
-
 # Audio
 * [RAVE](https://github.com/acids-ircam/RAVE)
 
 # Multi-purpose
 * [Replicate](https://replicate.com/)
 * Google Cloud: [AutoML](https://cloud.google.com/automl) & [VertexAI](https://cloud.google.com/vertex-ai)
+* Tensorflow
