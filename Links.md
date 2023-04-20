@@ -22,3 +22,6 @@
 * [Replicate](https://replicate.com/)
 * Google Cloud: [AutoML](https://cloud.google.com/automl) & [VertexAI](https://cloud.google.com/vertex-ai)
 * Tensorflow
+
+# References
+https://aiartists.org/ai-generated-art-tools
