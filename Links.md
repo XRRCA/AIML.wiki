@@ -1,6 +1,8 @@
 # Images
 * 3D model generation from 2D image with [NVIDIA NeRF](https://developer.nvidia.com/blog/getting-started-with-nvidia-instant-nerfs/)
 * [Mediapipe selfie segmentation example](https://github.com/google/mediapipe/blob/master/docs/solutions/selfie_segmentation.md)
+* [apple/ml-stable-diffusion](https://github.com/apple/ml-stable-diffusion) CoreML versions of Stable Diffusion models for Apple Silicon Macs
+* [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui/) WebUI for running Stable Diffusion locally on your machine (not yet optimized on MacOS)
 
 ## No code / Low code
 * [OpenAI DALL-E](https://labs.openai.com/), a closed source text-to-image diffusion model generator based on the same technology used for GPT, OpenAI's large language model.
