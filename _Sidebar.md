@@ -1,8 +1,0 @@
-### [Home](./Home)  
-### [Introduction](./Introduction)  
-### [Image Generation](./Image-Generation)  
-### [Image Recognition & Video Detection](./Image-Recognition-&-Video-Detection)  
-### [Video Generation](./Video-Generation)  
-### [Unity, Unreal, & XR](Unity,-Unreal,-&-XR)  
-### [Notable Art & Artists](./Notable-Art-&-Artists)  
-### [Links](./Links)
