@@ -1,18 +1,24 @@
 # Object detection / tracking
-* TouchDesigner blob tracking
-* OpenCV
+
+- TouchDesigner blob tracking
+- OpenCV
 
 # Depth Estimation
 
 # Face tracking
-* TouchDesigner Face track
+
+- TouchDesigner Face track
 
 # Motion tracking
-* OpenCV optical flow
-* TouchDesigner optical flow
+
+- OpenCV optical flow
+- TouchDesigner optical flow
 
 # No code/low code
-* [Liner.ai](https://liner.ai/)
+
+- [Liner.ai](https://liner.ai/)
 
 # Datasets
-* [Datasets collected by Liner.ai](https://liner.ai/datasets)
+
+- [Datasets collected by Liner.ai](https://liner.ai/datasets)
+
