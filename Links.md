@@ -13,6 +13,7 @@
 - [Diffusion Bee](https://diffusionbee.com/), a desktop GUI for MacOS for Stable Diffusion
 - [Jasper Art](https://www.jasper.ai/art)
 - [Real-ESRGAN](https://replicate.com/nightmareai/real-esrgan), image and video upscaler
+- [Paint by Text](https://paintbytext.chat/), an image-to-image generator that allows you to paint images using a chat interface
 
 # Text
 
