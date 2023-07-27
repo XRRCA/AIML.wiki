@@ -15,3 +15,7 @@ _Training data_ is the data used to train the machine learning model and is typi
 A _model_ is a statistical representation of a system that can be used to make predictions or decisions.
 
 A _neural network_ is type of machine learning model that involves a network of interconnected nodes that are designed to mimic the behavior of neurons in the human brain.
+
+# Disclaimer
+
+This article was written with the help of `gpt-3.5-turbo`.
